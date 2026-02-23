@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- HOME -->
+  <url>
+    <loc>https://casalidodonnalucata.it/</loc>
+    <xhtml:link rel="alternate" hreflang="it"
+      href="https://casalidodonnalucata.it/"/>
+    <xhtml:link rel="alternate" hreflang="en"
+      href="https://casalidodonnalucata.it/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default"
+      href="https://casalidodonnalucata.it/"/>
+  </url>
+
+  <url>
+    <loc>https://casalidodonnalucata.it/en/</loc>
+    <xhtml:link rel="alternate" hreflang="it"
+      href="https://casalidodonnalucata.it/"/>
+    <xhtml:link rel="alternate" hreflang="en"
+      href="https://casalidodonnalucata.it/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default"
+      href="https://casalidodonnalucata.it/"/>
+  </url>
+
+  <!-- LA CASA -->
+  <url>
+    <loc>https://casalidodonnalucata.it/la-casa.html</loc>
+    <xhtml:link rel="alternate" hreflang="it"
+      href="https://casalidodonnalucata.it/la-casa.html"/>
+    <xhtml:link rel="alternate" hreflang="en"
+      href="https://casalidodonnalucata.it/en/the-house.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default"
+      href="https://casalidodonnalucata.it/la-casa.html"/>
+  </url>
+
+  <url>
+    <loc>https://casalidodonnalucata.it/en/the-house.html</loc>
+    <xhtml:link rel="alternate" hreflang="it"
+      href="https://casalidodonnalucata.it/la-casa.html"/>
+    <xhtml:link rel="alternate" hreflang="en"
+      href="https://casalidodonnalucata.it/en/the-house.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default"
+      href="https://casalidodonnalucata.it/la-casa.html"/>
+  </url>
+
+  <!-- IL MARE -->
+  <url>
+    <loc>https://casalidodonnalucata.it/mare-miceni.html</loc>
+    <xhtml:link rel="alternate" hreflang="it"
+      href="https://casalidodonnalucata.it/mare-miceni.html"/>
+    <xhtml:link rel="alternate" hreflang="en"
+      href="https://casalidodonnalucata.it/en/the-sea.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default"
+      href="https://casalidodonnalucata.it/mare-miceni.html"/>
+  </url>
+
+  <url>
+    <loc>https://casalidodonnalucata.it/en/the-sea.html</loc>
+    <xhtml:link rel="alternate" hreflang="it"
+      href="https://casalidodonnalucata.it/mare-miceni.html"/>
+    <xhtml:link rel="alternate" hreflang="en"
+      href="https://casalidodonnalucata.it/en/the-sea.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default"
+      href="https://casalidodonnalucata.it/mare-miceni.html"/>
+  </url>
+
+  <!-- TERRITORIO -->
+  <url>
+    <loc>https://casalidodonnalucata.it/territorio.html</loc>
+    <xhtml:link rel="alternate" hreflang="it"
+      href="https://casalidodonnalucata.it/territorio.html"/>
+    <xhtml:link rel="alternate" hreflang="en"
+      href="https://casalidodonnalucata.it/en/territory.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default"
+      href="https://casalidodonnalucata.it/territorio.html"/>
+  </url>
+
+  <url>
+    <loc>https://casalidodonnalucata.it/en/territory.html</loc>
+    <xhtml:link rel="alternate" hreflang="it"
+      href="https://casalidodonnalucata.it/territorio.html"/>
+    <xhtml:link rel="alternate" hreflang="en"
+      href="https://casalidodonnalucata.it/en/territory.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default"
+      href="https://casalidodonnalucata.it/territorio.html"/>
+  </url>
+
+  <!-- CONTATTI -->
+  <url>
+    <loc>https://casalidodonnalucata.it/contatti.html</loc>
+    <xhtml:link rel="alternate" hreflang="it"
+      href="https://casalidodonnalucata.it/contatti.html"/>
+    <xhtml:link rel="alternate" hreflang="en"
+      href="https://casalidodonnalucata.it/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default"
+      href="https://casalidodonnalucata.it/contatti.html"/>
+  </url>
+
+  <url>
+    <loc>https://casalidodonnalucata.it/en/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="it"
+      href="https://casalidodonnalucata.it/contatti.html"/>
+    <xhtml:link rel="alternate" hreflang="en"
+      href="https://casalidodonnalucata.it/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default"
+      href="https://casalidodonnalucata.it/contatti.html"/>
+  </url>
+
+</urlset>

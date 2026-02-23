@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>Recensioni - Casa Lido Donnalucata</title>
+</head>
+<body>
+<section class="reviews" itemscope itemtype="https://schema.org/LocalBusiness">
+<div class="reviews-container">
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2026-01">
+<meta itemprop="author" content="Iveta, cz">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="9">
+<meta itemprop="bestRating" content="10">
+9/10
+</div>
+<p class="review-text" itemprop="reviewBody">“Lokace, rozložení pokojů.”</p>
+<div class="review-meta"><strong>Iveta, cz</strong> – Gennaio 2026<br><span class="review-source">Recensione verificata su Booking.com</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2025-11">
+<meta itemprop="author" content="Quadri, ch">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="10">
+<meta itemprop="bestRating" content="10">
+10/10
+</div>
+<p class="review-text" itemprop="reviewBody">“”</p>
+<div class="review-meta"><strong>Quadri, ch</strong> – Novembre 2025<br><span class="review-source">Recensione verificata su Booking.com</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2025-10">
+<meta itemprop="author" content="Elise">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="5">
+<meta itemprop="bestRating" content="5">
+★★★★★
+</div>
+<p class="review-text" itemprop="reviewBody">“Super locatie, naast het strand”</p>
+<div class="review-meta"><strong>Elise</strong> – Ottobre 2025<br><span class="review-source">Recensione verificata su Airbnb</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2025-09">
+<meta itemprop="author" content="Marcus">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="5">
+<meta itemprop="bestRating" content="5">
+★★★★★
+</div>
+<p class="review-text" itemprop="reviewBody">“Wir hatten einen wunderbaren Aufenthalt in Francescos Apartment in Donnalucata. Alles war genau so wie beschrieben – sauber, gemütlich und perfekt ausgestattet. Die Lage ist fantastisch, nur wenige Schritte vom Meer entfernt, was unseren Urlaub besonders erholsam gemacht hat. Vor Ort hat sich Ilenia um alles gekümmert. Sie war jederzeit telefonisch erreichbar, ausgesprochen freundlich und hat uns viele tolle Tipps für Ausflüge und Restaurants in der Umgebung gegeben. Wir haben uns rundum wohlgefühlt und werden mit Sicherheit wiederkommen.”</p>
+<div class="review-meta"><strong>Marcus</strong> – Settembre 2025<br><span class="review-source">Recensione verificata su Airbnb</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2025-08">
+<meta itemprop="author" content="Charles">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="5">
+<meta itemprop="bestRating" content="5">
+★★★★★
+</div>
+<p class="review-text" itemprop="reviewBody">“Great communication and very flexible on check in Iliana was a great help as we did arrive quite late!”</p>
+<div class="review-meta"><strong>Charles</strong> – Agosto 2025<br><span class="review-source">Recensione verificata su Airbnb</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2025-08">
+<meta itemprop="author" content="Andrea, it">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="10">
+<meta itemprop="bestRating" content="10">
+10/10
+</div>
+<p class="review-text" itemprop="reviewBody">“La signora Ilenia è stata molto disponibile e cordiale ,ci ha accolto benissimo e durante il soggiorno è stata sempre presente e mai invadente.Abbiamo trovato la casa molto pulita e profumata.”</p>
+<div class="review-meta"><strong>Andrea, it</strong> – Agosto 2025<br><span class="review-source">Recensione verificata su Booking.com</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2025-08">
+<meta itemprop="author" content="Angela, it">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="10">
+<meta itemprop="bestRating" content="10">
+10/10
+</div>
+<p class="review-text" itemprop="reviewBody">“😊 Ottima posizione ad un minuto dal mare”</p>
+<div class="review-meta"><strong>Angela, it</strong> – Agosto 2025<br><span class="review-source">Recensione verificata su Booking.com</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2025-07">
+<meta itemprop="author" content="Stefi">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="5">
+<meta itemprop="bestRating" content="5">
+★★★★★
+</div>
+<p class="review-text" itemprop="reviewBody">“Una casa accogliente in una posizione splendida! consigliato!!!”</p>
+<div class="review-meta"><strong>Stefi</strong> – Luglio 2025<br><span class="review-source">Recensione verificata su Airbnb</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2025-07">
+<meta itemprop="author" content="Alessio, it">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="10">
+<meta itemprop="bestRating" content="10">
+10/10
+</div>
+<p class="review-text" itemprop="reviewBody">“”</p>
+<div class="review-meta"><strong>Alessio, it</strong> – Luglio 2025<br><span class="review-source">Recensione verificata su Booking.com</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2025-07">
+<meta itemprop="author" content="Barbara, it">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="9">
+<meta itemprop="bestRating" content="10">
+9/10
+</div>
+<p class="review-text" itemprop="reviewBody">“😊 Appartamento tenuto molto bene, attrezzato sia con utensili da cucina che accessori per la spiaggia, con lettini e ombrelloni a disposizione. Spiaggia vicinissima, a 1 minuto a piedi, molto comoda con docce fredde per sciacquarsi. Passeggiata lungomare stessa distanza della spiaggia. Host gentilissimi e sempre disponibili per qualsiasi esigenza. Bella esperienza. Consigliatissimo.”</p>
+<div class="review-meta"><strong>Barbara, it</strong> – Luglio 2025<br><span class="review-source">Recensione verificata su Booking.com</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2025-06">
+<meta itemprop="author" content="Stephnaie">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="5">
+<meta itemprop="bestRating" content="5">
+★★★★★
+</div>
+<p class="review-text" itemprop="reviewBody">“Schöne Wohnung mit toller Lage. Der Strand ist wunderschön. Klares Wasser, alles sandig. Die Unterkunft stellt sogar Stühle, Liegen, einen Schirm und Surfbretter für Kinder bereit.”</p>
+<div class="review-meta"><strong>Stephnaie</strong> – Giugno 2025<br><span class="review-source">Recensione verificata su Airbnb</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2025-06">
+<meta itemprop="author" content="Roberto, it">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="9">
+<meta itemprop="bestRating" content="10">
+9/10
+</div>
+<p class="review-text" itemprop="reviewBody">“”</p>
+<div class="review-meta"><strong>Roberto, it</strong> – Giugno 2025<br><span class="review-source">Recensione verificata su Booking.com</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2025-05">
+<meta itemprop="author" content="Dmitry">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="5">
+<meta itemprop="bestRating" content="5">
+★★★★★
+</div>
+<p class="review-text" itemprop="reviewBody">“We had a wonderful stay at Francisco’s apartment – it's a perfect place for a family holiday or a longer stay. The location is excellent: just 50 meters from a beautiful, long beach that's great for both kids and adults. Don’t forget your snorkel – you can spot small crabs and even octopuses without swimming far!
+        	The apartment is fully equipped and comfortable, with three separate bedrooms, a kitchen, and two bathrooms. We especially appreciated the beach accessories like the umbrella and sun lounger – a nice touch that made our days at the beach even more enjoyable.
+		    The town has everything you need, including restaurants and shops. Sicily itself is full of amazing places to explore, and we’re sure you’ll want to come back again”</p>
+<div class="review-meta"><strong>Dmitry</strong> – Maggio 2025<br><span class="review-source">Recensione verificata su Airbnb</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2024-09">
+<meta itemprop="author" content="Josefine, de">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="9">
+<meta itemprop="bestRating" content="10">
+9/10
+</div>
+<p class="review-text" itemprop="reviewBody">“Wir wurden sehr freundlich empfangen. Es ist eine schnuckelige Unterkunft, mit allem ausgestattet was man benötigt.Wir konnten den Gastgeber jederzeit erreichen, wenn es Fragen gab. Die Lage und der Ort Donnalucata hat uns sehr gefallen.”</p>
+<div class="review-meta"><strong>Josefine, de</strong> – Settembre 2024<br><span class="review-source">Recensione verificata su Booking.com</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2024-08">
+<meta itemprop="author" content="Loredana, it">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="9">
+<meta itemprop="bestRating" content="10">
+9/10
+</div>
+<p class="review-text" itemprop="reviewBody">“”</p>
+<div class="review-meta"><strong>Loredana, it</strong> – Agosto 2024<br><span class="review-source">Recensione verificata su Booking.com</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2024-06">
+<meta itemprop="author" content="Giulia">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="5">
+<meta itemprop="bestRating" content="5">
+★★★★★
+</div>
+<p class="review-text" itemprop="reviewBody">“L'abitazione si trova praticamente sulla spiaggia, il posto è tranquillo e pieno di pace. Francesco è stato sempre molto attento e Ilenia molto disponibile e gentile dal check in al check out. consigliamo senza dubbio questa sistemazione e ringraziamo ancora i gestori per averci accolto con grande gentilezza”</p>
+<div class="review-meta"><strong>Giulia</strong> – Giugno 2024<br><span class="review-source">Recensione verificata su Airbnb</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2024-04">
+<meta itemprop="author" content="Charlie">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="5">
+<meta itemprop="bestRating" content="5">
+★★★★★
+</div>
+<p class="review-text" itemprop="reviewBody">“We had an absolutely beautiful stay at Francesco’s apartment. Right next to the beach in a beautiful location. It was an absolute pleasure to stay and we hope we can come again one day.”</p>
+<div class="review-meta"><strong>Charlie</strong> – Aprile 2024<br><span class="review-source">Recensione verificata su Airbnb</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2023-07">
+<meta itemprop="author" content="Nahad">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="5">
+<meta itemprop="bestRating" content="5">
+★★★★★
+</div>
+<p class="review-text" itemprop="reviewBody">“Excellent séjour dans cette charmante ville, très peu touristique. La plage est accessible à pied depuis la maison, idéale pour les enfants , sécurisée . Excellent glacier à proximité. De très belles villes à découvrir comme Raguse ou Modica, sans oublier la charmante Scicli. 
+			Bref, nous avons adoré, aussi, merci à notre hôte pour sa réactivité.”</p>
+<div class="review-meta"><strong>Nahad</strong> – Luglio 2023<br><span class="review-source">Recensione verificata su Airbnb</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2022-11">
+<meta itemprop="author" content="Nicolas">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="5">
+<meta itemprop="bestRating" content="5">
+★★★★★
+</div>
+<p class="review-text" itemprop="reviewBody">“Quelques dizaines de mètres de la plage, un glacier incroyable à quelques minutes (blue moon), endroit parfait pour une visite de la Sicile en famille. Nous y reviendrons avec plaisir.”</p>
+<div class="review-meta"><strong>Nicolas</strong> – Novembre 2022<br><span class="review-source">Recensione verificata su Airbnb</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2022-09">
+<meta itemprop="author" content="Olli">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="5">
+<meta itemprop="bestRating" content="5">
+★★★★★
+</div>
+<p class="review-text" itemprop="reviewBody">“Thank you for a great stay, everything was nice! The house was clean and located just off the tranquil beach”</p>
+<div class="review-meta"><strong>Olli</strong> – Settembre 2022<br><span class="review-source">Recensione verificata su Airbnb</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2022-08">
+<meta itemprop="author" content="Leonardo">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="5">
+<meta itemprop="bestRating" content="5">
+★★★★★
+</div>
+<p class="review-text" itemprop="reviewBody">“Francesco was really nice and fast answering all our questions. The place is perfect, really close to the beach, center of the village and supermarkets. 
+			It’s really family friendly (just mind the stairs) and the closest beach is clean and kids safe, with shallow water. You also find showers to clean the sand just in front of the beach entrance. Just lovely!!!”</p>
+<div class="review-meta"><strong>Leonardo</strong> – Agosto 2022<br><span class="review-source">Recensione verificata su Airbnb</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2022-06">
+<meta itemprop="author" content="Agne">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="5">
+<meta itemprop="bestRating" content="5">
+★★★★★
+</div>
+<p class="review-text" itemprop="reviewBody">“Good location, close to the see and on walking distance to town center. Perfect place for calm family stay.”</p>
+<div class="review-meta"><strong>Agne</strong> – Giugno 2022<br><span class="review-source">Recensione verificata su Airbnb</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2022-04">
+<meta itemprop="author" content="Sabina">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="5">
+<meta itemprop="bestRating" content="5">
+★★★★★
+</div>
+<p class="review-text" itemprop="reviewBody">“Ottima posizione, accoglienza Gentile e disponibile.
+			casa curata, ottima disposizione.”</p>
+<div class="review-meta"><strong>Sabina</strong> – Aprile 2022<br><span class="review-source">Recensione verificata su Airbnb</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2021-10">
+<meta itemprop="author" content="Valerija">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="5">
+<meta itemprop="bestRating" content="5">
+★★★★★
+</div>
+<p class="review-text" itemprop="reviewBody">“Recommend, second line (in my case it was advantage then disadvantage). You will be relaxed and very close to the sea and sun. Area is very friendly with all good out dining places.”</p>
+<div class="review-meta"><strong>Valerija</strong> – Ottobre 2021<br><span class="review-source">Recensione verificata su Airbnb</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2021-09">
+<meta itemprop="author" content="Susanne">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="5">
+<meta itemprop="bestRating" content="5">
+★★★★★
+</div>
+<p class="review-text" itemprop="reviewBody">“We enjoyed our stay so much. It has been a really great experience. The apartment is spacious for two people and it is really well equipped with whatever you need kitchen-wise or in general as a household. The beach is literally in front of the house. Exactly what we were looking for. Also beach equipment is in the house.
+			What has been very outstanding for us, was the great communication and service with Francesco! It felt like he was always around with his availability via phone and helped us in any case we had. We really appreciate this service. And we can fully recommend to book this place.”</p>
+<div class="review-meta"><strong>Susanne</strong> – Settembre 2021<br><span class="review-source">Recensione verificata su Airbnb</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2021-07">
+<meta itemprop="author" content="Constanza Stephanie">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="5">
+<meta itemprop="bestRating" content="5">
+★★★★★
+</div>
+<p class="review-text" itemprop="reviewBody">“This place is perfect, less than 1 block from the beach, and a great base to travel to all the towns in the region. highly recommended. the communication with the host was great as well.”</p>
+<div class="review-meta"><strong>Constanza Stephanie</strong> – Luglio 2021<br><span class="review-source">Recensione verificata su Airbnb</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2020-09">
+<meta itemprop="author" content="Nadine">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="5">
+<meta itemprop="bestRating" content="5">
+★★★★★
+</div>
+<p class="review-text" itemprop="reviewBody">“Lovely apartment right at a huge beach. We had everything we needed to enjoy our stay! 
+			Donnalucata is a very nice village too. Be sure to visit Blue Moon gelateria - yummy!”</p>
+<div class="review-meta"><strong>Nadine</strong> – Settembre 2020<br><span class="review-source">Recensione verificata su Airbnb</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2020-06">
+<meta itemprop="author" content="Giuseppe">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="5">
+<meta itemprop="bestRating" content="5">
+★★★★★
+</div>
+<p class="review-text" itemprop="reviewBody">“Assolutamente un'esperienza da ripetere, appartamento moderno con tutti i comfort, camere comode, spaziose e pulite, perfetto per una famiglia di 4/5 persone con le sue due camere singole + bagno al piano di sopra e camera matrimoniale (con spazio per brandina) + cucina/salone + bagno + lavanderia + verandina al piano terra. Spiaggia stupenda a pochi metri, lungomare (quello di Montalbano) dietro l'angolo. Passeggiata tra gelaterie, street food, pub e ristoranti molto belli. Veramente soddisfatti. Francesco è un super host, sempre gentile e disponibile. Consigliatissimo.”</p>
+<div class="review-meta"><strong>Giuseppe</strong> – Giugno 2020<br><span class="review-source">Recensione verificata su Airbnb</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2020-06">
+<meta itemprop="author" content="Giuseppe">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="5">
+<meta itemprop="bestRating" content="5">
+★★★★★
+</div>
+<p class="review-text" itemprop="reviewBody">“Assolutamente un'esperienza da ripetere, appartamento moderno con tutti i comfort, camere comode, spaziose e pulite, perfetto per una famiglia di 4/5 persone con le sue due camere singole + bagno al piano di sopra e camera matrimoniale (con spazio per brandina) + cucina/salone + bagno + lavanderia + verandina al piano terra. Spiaggia stupenda a pochi metri, lungomare (quello di Montalbano) dietro l'angolo. Passeggiata tra gelaterie, street food, pub e ristoranti molto belli. Veramente soddisfatti. Francesco è un super host, sempre gentile e disponibile. Consigliatissimo.”</p>
+<div class="review-meta"><strong>Giuseppe</strong> – Giugno 2020<br><span class="review-source">Recensione verificata su Airbnb</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2019-07">
+<meta itemprop="author" content="Marie-Armelle">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="5">
+<meta itemprop="bestRating" content="5">
+★★★★★
+</div>
+<p class="review-text" itemprop="reviewBody">“Bel appartement décoré avec beaucoup de goût. L'emplacement est vraiment parfait à côté de la plage de sable fin et très propre.  Il y a beaucoup de place pour poser sa serviette.    L'eau est transparente et chaude.    Francesco est très disponible et répond très rapidement à toutes les demandes.     La clim est vraiment un plus.   Sur place c'est Lorenzo qui nous a accueilli, il parle parfaitement français et est vraiment très gentil. Nous avons fait la connaissance de Mme giusy et sa fille et ce sont des personnes absolument adorables qui sont à proximité et très disponibles.   Merci beaucoup pour toutes vos attentions qui nous ont permis de passer un séjour formidable”</p>
+<div class="review-meta"><strong>Marie-Armelle</strong> – Luglio 2019<br><span class="review-source">Recensione verificata su Airbnb</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2019-06">
+<meta itemprop="author" content="Emanuele">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="5">
+<meta itemprop="bestRating" content="5">
+★★★★★
+</div>
+<p class="review-text" itemprop="reviewBody">“Siamo stati benissimo in questo grazioso appartamento, ben tenuto e pulito! Si trova a 2 passi (in senso vero) da una bellissima e lunghissima spiaggia libera di sabbia dorata (fantastico poter andare a mare la mattina senza dover prendere l'auto!). A 500 metri da casa (subito dopo il porticciolo del paese) vi è un'altra spiaggia (attrezzata con lettini, ombrelloni e bar), ma è più affollata. Noi abbiamo preferito di gran lunga la bella e più tranquilla spiaggia difronte casa. 
+			In appartamento c'erano anche 2 comode sdraio da spiaggia (con copri sole) e l'ombrellone! Abbiamo soggiornato in 4, i 2 figli dormivano nelle 2 singole al piano ammezzato (che dispone di un proprio bagno indipendente) e noi genitori di sotto nella camera matrimoniale (dove è presente un altro bagno). Cucina attrezzata di tutto il necessario per una villeggiatura al mare. Accoglienza della persona in loco e disponibilità del proprietario sono la ciliegina sulla torta. Consigliamo questo bell'appartamentino a chiunque cerchi un appartamento bello e funzionale vicino al mare. Noi torneremo sicuramente!”</p>
+<div class="review-meta"><strong>Emanuele</strong> – Giugno 2019<br><span class="review-source">Recensione verificata su Airbnb</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2018-11">
+<meta itemprop="author" content="John">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="5">
+<meta itemprop="bestRating" content="5">
+★★★★★
+</div>
+<p class="review-text" itemprop="reviewBody">“Really nice, clean, comfortable,  quite and tastefully decorated. The apartment is really at 50 meters from the main beach and a short block from the grocery stores. We loved it! Our family of 4 enjoyed stay at this lovely apartment, we had a wonderful time. Kitchen was well equipped with pots, pans, utensils; 2 bathrooms. The 4 A/C units were very efficient and beach supplies you need were provided. Bedroom mattress/pillows were comfortable and our daughters had fine slept upstairs in the 2 separated rooms. We would definitely recommend this apartment and would not hesitate to stay here on a future trip in southern Sicily!”</p>
+<div class="review-meta"><strong>John</strong> – Novembre 2018<br><span class="review-source">Recensione verificata su Airbnb</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2018-07">
+<meta itemprop="author" content="Simona">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="5">
+<meta itemprop="bestRating" content="5">
+★★★★★
+</div>
+<p class="review-text" itemprop="reviewBody">“A un passo dalla spiaggia di Donnalucata e dalla camminata al molo di Montalbano..bellissimo 😊”</p>
+<div class="review-meta"><strong>Simona</strong> – Luglio 2018<br><span class="review-source">Recensione verificata su Airbnb</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2017-08">
+<meta itemprop="author" content="Eleonora">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="5">
+<meta itemprop="bestRating" content="5">
+★★★★★
+</div>
+<p class="review-text" itemprop="reviewBody">“Con mio marito ed i nostri 2 figli abbiamo trascorso una splendida vacanza in questi delizioso paesino di mare. 
+			L'appartamento è stato la ciliegina sulla torta, grazioso, pulito e ben distribuito. Si trova proprio a due passi dal mare (nel vero senso della parola) che con 2 figli è stato per noi una vera liberazione dallo stress!
+			Oltre all'indiscutibile comodità della vicinanza dal mare, le altre cose che abbiamo apprezzato sono state senz'altro la presenza di due bagni (molto utili in una casa di mare), la disponibilità delle sedie a sdraio con l'ombrellone e la gentilezza e disponibilità del proprietario che ci ha fornito tante utili indicazioni. 
+			Noi consigliamo vivamente questo appartamento e speriamo di poterci tornare nuovamente il prossimo anno!”</p>
+<div class="review-meta"><strong>Eleonora</strong> – Agosto 2017<br><span class="review-source">Recensione verificata su Airbnb</span></div>
+</article>
+
+<article class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+<meta itemprop="datePublished" content="2015-11">
+<meta itemprop="author" content="Adriana">
+<div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+<meta itemprop="ratingValue" content="5">
+<meta itemprop="bestRating" content="5">
+★★★★★
+</div>
+<p class="review-text" itemprop="reviewBody">“Molto carino l'appartamento, ristrutturato da poco e con tutte le comodità per una famiglia con bambini. Curati anche i dettagli: climatizzatori per ogni camera, plafoniere che illuminano tutta la casa, lavanderia con lavatrice perfettamente funzionante e tv nuovissima a schermo piatto! Comodissimi i due bagni (quasi una rarità in appartamenti così piccoli). Un dieci va alla pulizia. Ottima anche la posizione, proprio a due passi dal mare. Un ringraziamento particolare al proprietario, il sig. Francesco, molto gentile e attento alle richieste degli ospiti. Grazie anche alla sig.ra Maria, puntualissima in tutto! Consiglio senza esitazioni questo appartamento a chi vuole trascorrere le vacanze a Donnalucata. Grazie ancora e speriamo di rivederci il prossimo anno magari per un periodo più lungo!”</p>
+<div class="review-meta"><strong>Adriana</strong> – Novembre 2015<br><span class="review-source">Recensione verificata su Airbnb</span></div>
+</article>
+
+</div>
+</section>
+</body>
+</html>
